@@ -4,7 +4,7 @@
 /[Bb]uild/
 /[Bb]uilds/
 /[Ll]ogs/
-/UserSettings/
+/[Uu]ser[Ss]ettings/
 
 *.csproj
 *.unityproj
@@ -19,3 +19,4 @@
 *.mdb
 *.opendb
 *.VC.db
+
